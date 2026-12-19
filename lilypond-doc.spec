@@ -7,7 +7,7 @@
 Summary:	HTML documentation for LilyPond
 Name:	lilypond-doc
 Version:		2.26.0
-Release:		1
+Release:		2
 License:		GPLv3+
 Group:		Publishing
 Url:		https://www.lilypond.org
